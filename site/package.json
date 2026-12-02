@@ -22,37 +22,42 @@
     "update:packageManager": "corepack use pnpm@latest"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "^2.14.0",
+    "@reduxjs/toolkit": "^2.16.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-icons": "^5.7.0",
     "react-redux": "^9.3.1",
     "react-vega": "^8.0.0",
-    "vega-embed": "^7.3.0",
+    "vega-embed": "^7.4.0",
     "vega-lite": "^6.5.0",
     "vega-typings": "^2.3.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
-    "@rsbuild/core": "^2.3.1",
+    "@biomejs/biome": "^2.6.9",
+    "@rsbuild/core": "^2.3.7",
     "@rsbuild/plugin-react": "^2.1.1",
     "@rstest/adapter-rsbuild": "^0.12.6",
     "@rstest/core": "^0.12.6",
-    "@tailwindcss/postcss": "^4.3.4",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.8",
-    "@types/react": "^19.3.0",
+    "@testing-library/user-event": "^14.6.13",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "happy-dom": "^21.0.4",
-    "tailwindcss": "^4.3.4",
+    "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   },
-  "packageManager": "pnpm@12.6.0+sha512.3ef68f951cb111ac204b4a5a16f0b2ddf0da56a96e0413e81d855d9f0b55ef926714709028e1cd00c405c2c5fb7b9e8ec4dc46777c805d0373c2f2ff00fd20ec",
+  "packageManager": "pnpm@12.25.1",
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "^24.22.2",
+      "version": "^26.14.0",
+      "onFail": "download"
+    },
+    "packageManager": {
+      "name": "pnpm",
+      "version": ">=12.18.0",
       "onFail": "download"
     }
   },
