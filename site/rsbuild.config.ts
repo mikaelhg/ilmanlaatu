@@ -16,6 +16,7 @@ export default defineConfig({
       js: 'app.js',
       css: 'app.css',
     },
+    polyfill: 'entry',
   },
   performance: {
     chunkSplit: {
