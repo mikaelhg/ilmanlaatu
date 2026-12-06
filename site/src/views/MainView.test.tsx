@@ -4,12 +4,7 @@ import MainView from "./MainView";
 
 rs.mock("../components/AirQualityGraph", () => ({
   default: (p: { field: string; title: string; domainMax?: number }) => (
-    <div
-      data-testid="graph"
-      data-field={p.field}
-      data-title={p.title}
-      data-max={p.domainMax}
-    />
+    <div data-testid="graph" data-field={p.field} data-title={p.title} data-max={p.domainMax} />
   ),
 }));
 

@@ -1,21 +1,9 @@
 // FMI air quality index classes.
 // https://www.ilmatieteenlaitos.fi/ilmanlaatuindeksi
 
-export const CLASS_NAMES = [
-  "hyvä",
-  "tyydyttävä",
-  "välttävä",
-  "huono",
-  "erittäin huono",
-] as const;
+export const CLASS_NAMES = ["hyvä", "tyydyttävä", "välttävä", "huono", "erittäin huono"] as const;
 
-export const CLASS_COLORS = [
-  "#4caf50",
-  "#cddc39",
-  "#ffc107",
-  "#f44336",
-  "#9c27b0",
-] as const;
+export const CLASS_COLORS = ["#4caf50", "#cddc39", "#ffc107", "#f44336", "#9c27b0"] as const;
 
 export interface FieldClasses {
   /** Ascending lower bounds of classes 2..5; a value on a limit belongs to the worse class. */
@@ -46,10 +34,7 @@ export function classIndex(limits: readonly number[], value: number): number {
 }
 
 /** Class bands clipped to the fixed scale [0, domainMax]. */
-export function makeBands(
-  limits: readonly number[],
-  domainMax: number,
-): Band[] {
+export function makeBands(limits: readonly number[], domainMax: number): Band[] {
   const edges = [0, ...limits, Number.POSITIVE_INFINITY];
   return CLASS_NAMES.map((name, i) => ({
     lo: edges[i],

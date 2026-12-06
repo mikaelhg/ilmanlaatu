@@ -16,9 +16,7 @@ function makeNowLayer(field: string) {
   const classes = FIELD_CLASSES[field];
   const unit = classes?.unit ? ` ${classes.unit}` : "";
   const value = `format(datum.now, '.1f') + '${unit}'`;
-  const label = classes
-    ? `${value} + ' · ' + (${className(classes.limits)})`
-    : value;
+  const label = classes ? `${value} + ' · ' + (${className(classes.limits)})` : value;
   return {
     transform: [
       { joinaggregate: [{ op: "max", field: "time", as: "latest" }] },
@@ -42,11 +40,7 @@ function makeNowLayer(field: string) {
   } as const;
 }
 
-export function makeVegaSpec(
-  field: string,
-  title: string,
-  domainMax = 100,
-): VisualizationSpec {
+export function makeVegaSpec(field: string, title: string, domainMax = 100): VisualizationSpec {
   const classes = FIELD_CLASSES[field];
   const bandsLayer = classes && {
     data: { values: makeBands(classes.limits, domainMax) },
@@ -194,15 +188,7 @@ export const finnishLocale = (): Locale => {
       date: "%-d.%-m.%Y",
       time: "%H:%M:%S",
       periods: ["", ""],
-      days: [
-        "sunnuntai",
-        "maanantai",
-        "tiistai",
-        "keskiviikko",
-        "torstai",
-        "perjantai",
-        "lauantai",
-      ],
+      days: ["sunnuntai", "maanantai", "tiistai", "keskiviikko", "torstai", "perjantai", "lauantai"],
       shortDays: ["Su", "Ma", "Ti", "Ke", "To", "Pe", "La"],
       months: [
         "tammikuu",

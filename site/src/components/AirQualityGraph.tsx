@@ -12,7 +12,5 @@ export default function AirQualityGraph({ field, title, domainMax = 100 }: AirQu
   const spec = useMemo(() => {
     return makeVegaSpec(field, title, domainMax);
   }, [field, title, domainMax]);
-  return (
-    <VegaEmbed className="h-full w-full" spec={spec} options={vegaOptions} />
-  );
+  return <VegaEmbed className="h-full w-full" spec={spec} options={vegaOptions} />;
 }

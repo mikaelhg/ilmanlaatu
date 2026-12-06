@@ -6,9 +6,7 @@ describe("getFmiUrl", () => {
   const p = url.searchParams;
 
   it("targets the FMI timeseries endpoint over https", () => {
-    expect(url.origin + url.pathname).toBe(
-      "https://opendata.fmi.fi/timeseries",
-    );
+    expect(url.origin + url.pathname).toBe("https://opendata.fmi.fi/timeseries");
   });
 
   it("requests only station id, time and the given field", () => {
@@ -28,9 +26,7 @@ describe("getFmiUrl", () => {
   });
 
   it("uses a well-formed bbox of lon,lat,lon,lat", () => {
-    const [minLon, minLat, maxLon, maxLat] = (p.get("bbox") ?? "")
-      .split(",")
-      .map(Number);
+    const [minLon, minLat, maxLon, maxLat] = (p.get("bbox") ?? "").split(",").map(Number);
     expect(minLon).toBeLessThan(maxLon);
     expect(minLat).toBeLessThan(maxLat);
     // sanity: within Finland
@@ -42,8 +38,6 @@ describe("getFmiUrl", () => {
 
   it("reflects a different field", () => {
     const other = new URL(getFmiUrl("AQINDEX_PT1H_avg"));
-    expect(other.searchParams.get("param")).toBe(
-      "fmisid,time,AQINDEX_PT1H_avg",
-    );
+    expect(other.searchParams.get("param")).toBe("fmisid,time,AQINDEX_PT1H_avg");
   });
 });

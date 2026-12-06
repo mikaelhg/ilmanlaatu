@@ -56,16 +56,13 @@ describe("class bands and current value", () => {
 
   it("draws bands first, behind everything else, for classified fields", () => {
     for (const f of ["AQINDEX_PT1H_avg", "PM25_PT1H_avg", "PM10_PT1H_avg"]) {
-      // biome-ignore lint/suspicious/noExplicitAny: inspecting the spec shape
       expect(layers(f)[0].mark.type).toBe("rect");
     }
   });
 
   it("draws no bands for fields without an official classification", () => {
     // biome-ignore lint/suspicious/noExplicitAny: inspecting the spec shape
-    expect(
-      layers("QBCPM25_PT1H_avg").some((l: any) => l.mark.type === "rect"),
-    ).toBe(false);
+    expect(layers("QBCPM25_PT1H_avg").some((l: any) => l.mark.type === "rect")).toBe(false);
   });
 
   it("always shows a current-value text layer on top", () => {
@@ -76,10 +73,7 @@ describe("class bands and current value", () => {
 
 describe("data contract with FMI CSV", () => {
   it("parses UTC timestamps and drops NaN values", async () => {
-    const csv = readFileSync(
-      new URL("../__fixtures__/pm10.csv", import.meta.url),
-      "utf8",
-    );
+    const csv = readFileSync(new URL("../__fixtures__/pm10.csv", import.meta.url), "utf8");
     // biome-ignore lint/suspicious/noExplicitAny: spec is a Vega-Lite object
     const { spec } = compile(makeVegaSpec(FIELD, "PM10") as any);
 

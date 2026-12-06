@@ -1,11 +1,5 @@
 import { describe, expect, it } from "@rstest/core";
-import {
-  CLASS_COLORS,
-  CLASS_NAMES,
-  classIndex,
-  FIELD_CLASSES,
-  makeBands,
-} from "./aq-classes";
+import { CLASS_COLORS, CLASS_NAMES, classIndex, FIELD_CLASSES, makeBands } from "./aq-classes";
 
 describe("FIELD_CLASSES", () => {
   it("has strictly ascending limits for the four class boundaries", () => {
@@ -57,11 +51,7 @@ describe("makeBands", () => {
 
   it("clips bands to the domain and drops those above it", () => {
     const bands = makeBands(FIELD_CLASSES.PM10_PT1H_avg.limits, 100);
-    expect(bands.map((b) => b.name)).toEqual([
-      "hyvä",
-      "tyydyttävä",
-      "välttävä",
-    ]);
+    expect(bands.map((b) => b.name)).toEqual(["hyvä", "tyydyttävä", "välttävä"]);
     expect(bands[2].hi).toBe(100);
   });
 });
