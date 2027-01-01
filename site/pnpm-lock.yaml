@@ -201,11 +201,11 @@ importers:
         specifier: ^9.3.3
         version: 9.3.3(@types/react@19.3.4)(react@19.3.1)(redux@5.0.1)
       react-vega:
-        specifier: ^8.0.0
-        version: 8.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vega-embed@8.0.0(vega-lite@6.5.0(vega@6.4.5))(vega@6.4.5))
+        specifier: ^8.1.0
+        version: 8.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vega-embed@8.0.2(vega-lite@6.5.0(vega@6.4.5))(vega@6.4.5))
       vega-embed:
-        specifier: ^8.0.0
-        version: 8.0.0(vega-lite@6.5.0(vega@6.4.5))(vega@6.4.5)
+        specifier: ^8.0.2
+        version: 8.0.2(vega-lite@6.5.0(vega@6.4.5))(vega@6.4.5)
       vega-lite:
         specifier: ^6.5.0
         version: 6.5.0(vega@6.4.5)
@@ -220,11 +220,11 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1(@rsbuild/core@2.3.10(core-js@3.52.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))
       '@rstest/adapter-rsbuild':
-        specifier: ^1.0.0
-        version: 1.0.0(@rsbuild/core@2.3.10(core-js@3.52.0))(@rstest/core@1.0.0(core-js@3.52.0)(happy-dom@21.0.4))
+        specifier: ^1.0.1
+        version: 1.0.1(@rsbuild/core@2.3.10(core-js@3.52.0))(@rstest/core@1.0.1(core-js@3.52.0)(happy-dom@21.0.4))
       '@rstest/core':
-        specifier: ^1.0.0
-        version: 1.0.0(core-js@3.52.0)(happy-dom@21.0.4)
+        specifier: ^1.0.1
+        version: 1.0.1(core-js@3.52.0)(happy-dom@21.0.4)
       '@tailwindcss/postcss':
         specifier: ^4.3.5
         version: 4.3.5
@@ -616,15 +616,15 @@ packages:
       '@rspack/core':
         optional: true
 
-  '@rstest/adapter-rsbuild@1.0.0':
-    resolution: {integrity: sha512-DtNSKKh1n3n4jMb5O0m49BmbTNIh3rB/ebwY8SUJKCaCFspqUUwbu40LBy3zkVU4GoZzuqnRWTTwXFuAQL1jLw==}
+  '@rstest/adapter-rsbuild@1.0.1':
+    resolution: {integrity: sha512-5k2PiBgAyV4ZndSeGRTAykG0Xc7TVDhFx/fzrUkYssAg2kTDaefmCJPzstCgy+mIsgcd4iYBO+43/0rHEO0v6A==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@rsbuild/core': ^1.0.0 || ^2.0.0
       '@rstest/core': ^1.0.0
 
-  '@rstest/core@1.0.0':
-    resolution: {integrity: sha512-XsTVOyENK1PWZ+SyMk7zCAQx/2PlN6rx8hKT5skwIUiaMqIJsO7lxvY8RrXfvJUDhFvy4irT2TLY4P8WPQj9Gg==}
+  '@rstest/core@1.0.1':
+    resolution: {integrity: sha512-Tj9856yj07lRt+be2xcgVwigAnvCjoszLT0MDsQ3st5L1yZVZfsnZVwuRJzgQLAOadoUgIZWzeY4+CTJgU+pAQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -1412,12 +1412,12 @@ packages:
     resolution: {integrity: sha512-5HdstYgoJBbBofjapO5qCPcovECJCBfvjLb+iTcsmqDFVMRdqy0qs7iiInBJTUXmIFc2bjoc5b2HVLp2zRtYhQ==}
     engines: {node: '>=0.10.0'}
 
-  react-vega@8.0.0:
-    resolution: {integrity: sha512-euye4Gec2ScnUK1zbSA2tzZXUwBmbba8bfbzaRVhdEJTGQfaD78bSgqrccrl9b2fKZS1TZXR0NADEHVe6nxvBg==}
+  react-vega@8.1.0:
+    resolution: {integrity: sha512-HEYlVKZeyu1qIfk+LAVrmFnBaHVo8K0fwDMKAhypfIeL5oTV/6OXfd1h1Hmz/Ma8ICsSSlQuSZmKvGfPYaURTw==}
     peerDependencies:
       react: ^17 || ^18 || ^19
       react-dom: ^17 || ^18 || ^19
-      vega-embed: ^7
+      vega-embed: ^7 || ^8
 
   react@19.3.1:
     resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==}
@@ -1509,8 +1509,8 @@ packages:
   vega-dataflow@6.1.7:
     resolution: {integrity: sha512-RYASnhXF692b1Wc0Px/kuFmpBLEVFmBcxf4RxMdj2PB0z8+0Y6HuC8lt6CDXqNGA4xMsVDqRStYam1ksgo1oPQ==}
 
-  vega-embed@8.0.0:
-    resolution: {integrity: sha512-dP0DfeevnqXhqKH4MYL3UUb6hxamLmGDuKE5t4PWSBKiuyVFHquAvIrVyI3R4J9MYO0kPG2Pe40nn+mWPHHpMw==}
+  vega-embed@8.0.2:
+    resolution: {integrity: sha512-IFlhGRfFPsyRSqErS/fLh/DpdLX+Tw6fk16phXBjAxd1clQ3++mEp+od6ufKGGv/PAeRyM/xp5le52yurPeHfw==}
     peerDependencies:
       vega: '*'
       vega-lite: '*'
@@ -1539,8 +1539,8 @@ packages:
   vega-hierarchy@5.1.6:
     resolution: {integrity: sha512-7l2Tz3Hxhhx1fIxQ6JjqZw9KJfkbEOWj6k1tHK1zQ3ozOk7XS897a20057am3d39FNn87yQnfFnj2XAO4fQlvA==}
 
-  vega-interpreter@2.3.5:
-    resolution: {integrity: sha512-gAahXEDfmCeqLgzQbTgZvYj4cb6whyflxxrR0kZKkGqK+hIukRbCnKl2cls2osISZsHhz8Q8DygeXaW5bgfnxw==}
+  vega-interpreter@2.3.6:
+    resolution: {integrity: sha512-WKOeI5K39R800GaWBOHczkpapYqJK/JB5idV5NELGBNyzu3cY+zlhS0/+U/6ToZr4sQNRssDA/WjzDICmUsEVQ==}
 
   vega-label@2.1.7:
     resolution: {integrity: sha512-Gji0DVuG29aYlfpoDh08aVhd5jAeMDIO7/sXgck4mTPejJ6is7BkdLs2ihHLTx/jXsjydeLdzQMfv1fSD24WVA==}
@@ -1602,6 +1602,9 @@ packages:
 
   vega-util@2.1.6:
     resolution: {integrity: sha512-HO5M18pM+uf+07aJ89lPjvpAkIRXGPXeSzDA3YRS22lvre1+DmpLrZg98xNw6eSGtv1DFsA86bF4xpMLXBjjdw==}
+
+  vega-util@2.1.7:
+    resolution: {integrity: sha512-bMs51mtCjUqj77oVON/tIX1N1/ukzvCMXfC+4Et7/l6s8rOaVG6GsCnXWOTwOaUOiR5ttsh6J2ec7vlY9tK0gg==}
 
   vega-view-transforms@5.2.5:
     resolution: {integrity: sha512-V/OeKa8k47Tp7baGyFJuO7CrWlRW4Sfpk9+mIr9hBOZT77JSSB5LmTF16DW1Yk+VAn4F5pOCaLsGg675dQiMBA==}
@@ -1935,12 +1938,12 @@ snapshots:
     optionalDependencies:
       '@rspack/core': 2.3.7(@swc/helpers@0.5.24)
 
-  '@rstest/adapter-rsbuild@1.0.0(@rsbuild/core@2.3.10(core-js@3.52.0))(@rstest/core@1.0.0(core-js@3.52.0)(happy-dom@21.0.4))':
+  '@rstest/adapter-rsbuild@1.0.1(@rsbuild/core@2.3.10(core-js@3.52.0))(@rstest/core@1.0.1(core-js@3.52.0)(happy-dom@21.0.4))':
     dependencies:
       '@rsbuild/core': 2.3.10(core-js@3.52.0)
-      '@rstest/core': 1.0.0(core-js@3.52.0)(happy-dom@21.0.4)
+      '@rstest/core': 1.0.1(core-js@3.52.0)(happy-dom@21.0.4)
 
-  '@rstest/core@1.0.0(core-js@3.52.0)(happy-dom@21.0.4)':
+  '@rstest/core@1.0.1(core-js@3.52.0)(happy-dom@21.0.4)':
     dependencies:
       '@rsbuild/core': 2.4.0-rc.0(core-js@3.52.0)
       '@types/chai': 5.2.3
@@ -2435,12 +2438,12 @@ snapshots:
 
   react-refresh@0.19.0: {}
 
-  react-vega@8.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vega-embed@8.0.0(vega-lite@6.5.0(vega@6.4.5))(vega@6.4.5)):
+  react-vega@8.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vega-embed@8.0.2(vega-lite@6.5.0(vega@6.4.5))(vega@6.4.5)):
     dependencies:
       fast-deep-equal: 3.1.3
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      vega-embed: 8.0.0(vega-lite@6.5.0(vega@6.4.5))(vega@6.4.5)
+      vega-embed: 8.0.2(vega-lite@6.5.0(vega@6.4.5))(vega@6.4.5)
 
   react@19.3.1: {}
 
@@ -2532,22 +2535,22 @@ snapshots:
     dependencies:
       d3-array: 3.2.5
       vega-dataflow: 6.1.7
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-dataflow@6.1.7:
     dependencies:
       vega-format: 2.1.6
       vega-loader: 5.1.6
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
-  vega-embed@8.0.0(vega-lite@6.5.0(vega@6.4.5))(vega@6.4.5):
+  vega-embed@8.0.2(vega-lite@6.5.0(vega@6.4.5))(vega@6.4.5):
     dependencies:
       fast-json-patch: 3.2.0
       json-stringify-pretty-compact: 4.0.0
       semver: 7.8.6
       tslib: 2.9.1
       vega: 6.4.5
-      vega-interpreter: 2.3.5
+      vega-interpreter: 2.3.6
       vega-lite: 6.5.0(vega@6.4.5)
       vega-schema-url-parser: 3.0.2
       vega-themes: 3.0.0(vega-lite@6.5.0(vega@6.4.5))(vega@6.4.5)
@@ -2559,7 +2562,7 @@ snapshots:
       d3-interpolate: 3.0.2
       vega-dataflow: 6.1.7
       vega-scale: 8.1.6
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-event-selector@4.0.0: {}
 
@@ -2572,7 +2575,7 @@ snapshots:
     dependencies:
       d3-force: 3.0.1
       vega-dataflow: 6.1.7
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-format@2.1.6:
     dependencies:
@@ -2580,7 +2583,7 @@ snapshots:
       d3-format: 3.1.3
       d3-time-format: 4.1.1
       vega-time: 3.3.4
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-functions@6.2.5:
     dependencies:
@@ -2595,7 +2598,7 @@ snapshots:
       vega-selections: 6.1.8
       vega-statistics: 2.0.2
       vega-time: 3.3.4
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-geo@5.1.6:
     dependencies:
@@ -2606,24 +2609,24 @@ snapshots:
       vega-dataflow: 6.1.7
       vega-projection: 2.1.6
       vega-statistics: 2.0.2
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-hierarchy@5.1.6:
     dependencies:
       d3-hierarchy: 3.1.3
       vega-dataflow: 6.1.7
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
-  vega-interpreter@2.3.5:
+  vega-interpreter@2.3.6:
     dependencies:
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-label@2.1.7:
     dependencies:
       vega-canvas: 2.0.1
       vega-dataflow: 6.1.7
       vega-scenegraph: 5.3.4
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-lite@6.5.0(vega@6.4.5):
     dependencies:
@@ -2640,7 +2643,7 @@ snapshots:
       d3-dsv: 3.0.2
       topojson-client: 3.1.0
       vega-format: 2.1.6
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-parser@7.1.6:
     dependencies:
@@ -2648,7 +2651,7 @@ snapshots:
       vega-event-selector: 4.0.0
       vega-functions: 6.2.5
       vega-scale: 8.1.6
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-projection@2.1.6:
     dependencies:
@@ -2661,12 +2664,12 @@ snapshots:
       d3-array: 3.2.5
       vega-dataflow: 6.1.7
       vega-statistics: 2.0.2
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-runtime@7.1.6:
     dependencies:
       vega-dataflow: 6.1.7
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-scale@8.1.6:
     dependencies:
@@ -2675,7 +2678,7 @@ snapshots:
       d3-scale: 4.0.3
       d3-scale-chromatic: 3.1.1
       vega-time: 3.3.4
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-scenegraph@5.3.4:
     dependencies:
@@ -2684,7 +2687,7 @@ snapshots:
       vega-canvas: 2.0.1
       vega-loader: 5.1.6
       vega-scale: 8.1.6
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-schema-url-parser@3.0.2: {}
 
@@ -2692,7 +2695,7 @@ snapshots:
     dependencies:
       d3-array: 3.2.4
       vega-expression: 6.2.5
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-statistics@2.0.2:
     dependencies:
@@ -2707,7 +2710,7 @@ snapshots:
     dependencies:
       d3-array: 3.2.5
       d3-time: 3.1.1
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-tooltip@2.0.1:
     dependencies:
@@ -2720,7 +2723,7 @@ snapshots:
       vega-dataflow: 6.1.7
       vega-statistics: 2.0.2
       vega-time: 3.3.4
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-typings@2.3.4:
     dependencies:
@@ -2731,11 +2734,13 @@ snapshots:
 
   vega-util@2.1.6: {}
 
+  vega-util@2.1.7: {}
+
   vega-view-transforms@5.2.5:
     dependencies:
       vega-dataflow: 6.1.7
       vega-scenegraph: 5.3.4
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-view@6.2.4:
     dependencies:
@@ -2746,13 +2751,13 @@ snapshots:
       vega-functions: 6.2.5
       vega-runtime: 7.1.6
       vega-scenegraph: 5.3.4
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-voronoi@5.1.6:
     dependencies:
       d3-delaunay: 6.0.6
       vega-dataflow: 6.1.7
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega-wordcloud@5.1.6:
     dependencies:
@@ -2760,7 +2765,7 @@ snapshots:
       vega-dataflow: 6.1.7
       vega-scale: 8.1.6
       vega-statistics: 2.0.2
-      vega-util: 2.1.6
+      vega-util: 2.1.7
 
   vega@6.4.5:
     dependencies:
@@ -2786,7 +2791,7 @@ snapshots:
       vega-time: 3.3.4
       vega-transforms: 5.2.6
       vega-typings: 2.3.4
-      vega-util: 2.1.6
+      vega-util: 2.1.7
       vega-view: 6.2.4
       vega-view-transforms: 5.2.5
       vega-voronoi: 5.1.6
